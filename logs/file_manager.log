@@ -1,0 +1,5 @@
+Usage: File_manager.sh {create|delete|list|rename} <filename> [newname]
+File 'sample.txt' created successfully.
+Usage: File_manager.sh {create|delete|list|rename} <filename> [newname]
+File renamed from 'sample.txt' to 'sample1.txt'.
+File 'sample1.txt' deleted successfully.

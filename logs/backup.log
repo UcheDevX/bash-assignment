@@ -1,0 +1,4 @@
+Usage: backup.sh <directory_to_backup>
+Creating backup of './'...
+Backup created successfully: backups/backup_20260402_015714.tar.gz
+Old backups cleaned (keeping last 5).

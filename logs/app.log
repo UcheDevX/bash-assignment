@@ -1,0 +1,20 @@
+=== DevOps Bash Toolkit Started - Thu Apr  2 02:20:42 WAT 2026 ===
+Invalid choice. Please select 1-4.
+Exiting DevOps Bash Toolkit. Goodbye!
+=== DevOps Bash Toolkit Started - Thu Apr  2 02:21:56 WAT 2026 ===
+Running all core scripts...
+Running: user_info.sh
+Hello Uche From Nigeria! You are an Adult.
+=== DevOps Bash Toolkit Started - Thu Apr  2 02:22:29 WAT 2026 ===
+Running: system_check.sh
+Error: scripts/system_check.sh not found or not executable
+----------------------------------------
+Exiting DevOps Bash Toolkit. Goodbye!
+=== DevOps Bash Toolkit Started - Thu Apr  2 02:28:27 WAT 2026 ===
+Running: system_check.sh
+Error: scripts/system_check.sh not found or not executable
+----------------------------------------
+Exiting DevOps Bash Toolkit. Goodbye!
+=== DevOps Bash Toolkit Started - Thu Apr  2 02:41:43 WAT 2026 ===
+=== DevOps Bash Toolkit Started - Thu Apr  2 02:45:01 WAT 2026 ===
+Exiting DevOps Bash Toolkit. Goodbye!

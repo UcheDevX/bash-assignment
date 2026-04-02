@@ -1,0 +1,32 @@
+=== System Check Report - Thu Apr  2 01:30:25 WAT 2026 ===
+====================================
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         119G   75G   44G  64% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.5G  954G   1% /
+none            1.9G   76K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G  780K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+C:\             119G   75G   44G  64% /mnt/c
+snapfuse         67M   67M     0 100% /snap/core24/1499
+snapfuse         67M   67M     0 100% /snap/core24/1587
+snapfuse         11M   11M     0 100% /snap/htop/5548
+snapfuse         11M   11M     0 100% /snap/htop/5716
+snapfuse         49M   49M     0 100% /snap/snapd/25935
+snapfuse         49M   49M     0 100% /snap/snapd/26382
+tmpfs           383M   20K  383M   1% /run/user/1000
+
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:            3823         452        3361           3         147        3370
+Swap:           1024           0        1024
+
+CPU Load & Uptime:
+ 01:30:25 up 55 min,  1 user,  load average: 0.01, 0.02, 0.00

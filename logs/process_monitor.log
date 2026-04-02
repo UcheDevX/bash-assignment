@@ -1,0 +1,11 @@
+Usage: process_monitor.sh <process_name>
+=== Process Monitor: nginx - Thu Apr  2 02:07:28 WAT 2026 ===
+nginx is Running
+Final Status: Running
+Process monitoring completed.
+=== Process Monitor: docker - Thu Apr  2 02:07:42 WAT 2026 ===
+docker is Stopped
+Attempting to restart docker...
+Simulated restart completed for docker
+Final Status: Restarted
+Process monitoring completed.
